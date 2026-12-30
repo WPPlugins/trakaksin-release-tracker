@@ -1,0 +1,70 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+/* Block editor only: spacing and focus for the Developer Portfolio settings card. */
+.trakaksin-block-editor {
+	box-sizing: border-box;
+	display: flex;
+	flex-direction: column;
+	gap: 20px;
+	padding: 24px;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	background: #fff;
+	color: #1e1e1e;
+}
+.trakaksin-block-editor .trakaksin-block-editor__title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin: 0;
+	font-size: 20px;
+	line-height: 1.3;
+}
+.trakaksin-block-editor .trakaksin-block-editor__fields {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 16px 20px;
+}
+.trakaksin-block-editor .components-base-control,
+.trakaksin-block-editor .components-base-control__field {
+	margin: 0;
+}
+.trakaksin-block-editor :is(.components-base-control__label, .components-input-control__label, label) {
+	display: block;
+	margin: 0 0 8px;
+	font-size: 11px;
+	font-weight: 600;
+	line-height: 1.4;
+	text-transform: uppercase;
+	letter-spacing: 0;
+}
+/* SelectControl already spaces its label through its own wrapper. */
+.trakaksin-block-editor .components-input-control__label {
+	margin-bottom: 0;
+}
+.trakaksin-block-editor input[type="text"] {
+	box-sizing: border-box;
+	min-height: 40px;
+	padding: 0 12px;
+	border: 1px solid #949494;
+}
+.trakaksin-block-editor .components-base-control__help {
+	margin: 8px 0 0;
+	color: #757575;
+	font-size: 12px;
+	font-style: normal;
+}
+.trakaksin-block-editor :is(input, select) {
+	border-radius: 4px;
+}
+.trakaksin-block-editor :is(input, select):focus,
+.trakaksin-block-editor :is(input, select):focus-visible {
+	border-color: var(--wp-admin-theme-color, #3858e9);
+	box-shadow: 0 0 0 1px var(--wp-admin-theme-color, #3858e9);
+	outline: 2px solid transparent;
+}
+.trakaksin-block-editor .trakaksin-block-editor__help {
+	margin: 0;
+	color: #50575e;
+	font-size: 13px;
+	line-height: 1.5;
+}

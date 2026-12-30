@@ -1,0 +1,202 @@
+/* SPDX-License-Identifier: GPL-2.0-or-later */
+/*
+ * Trakaksin portfolio. The wrapper has no background of its own: cards and the table
+ * panel carry the surface, and text outside them inherits the page's colour, so the
+ * output fits light and dark themes and the wp-admin background alike.
+ */
+.trakaksin-portfolio {
+	--trakaksin-ink: #0f1729;
+	--trakaksin-muted: #5b6578;
+	--trakaksin-line: #e2e7f0;
+	--trakaksin-control: #cdd4e0;
+	--trakaksin-surface: #ffffff;
+	--trakaksin-head: #f7f8fb;
+	--trakaksin-hover: #fafbfe;
+	--trakaksin-accent: #4338ca;
+	--trakaksin-accent-soft: #eef0ff;
+	--trakaksin-green: #0d7a4b;
+	--trakaksin-green-bg: #e7f6ee;
+	--trakaksin-amber: #8a5200;
+	--trakaksin-amber-bg: #fdf1dc;
+	--trakaksin-red: #a12324;
+	--trakaksin-red-bg: #fce9e8;
+	--trakaksin-star: #e5a00d;
+	--trakaksin-star-off: #d8dee9;
+	--trakaksin-shadow: 0 1px 2px rgba(15, 23, 41, .04);
+	--trakaksin-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+	background: transparent;
+	color: inherit;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+	font-size: 15px;
+	line-height: 1.55;
+	max-width: 100%;
+	min-width: 0;
+	text-align: start;
+	-webkit-font-smoothing: antialiased;
+	/* Width comes from the parent only: wide tables never stretch grid, flex or tab containers. */
+	contain: inline-size;
+}
+.wp-block-trakaksin-portfolio { min-width: 0; max-width: 100%; }
+.trakaksin-portfolio *, .trakaksin-portfolio *::before, .trakaksin-portfolio *::after { box-sizing: border-box; }
+.trakaksin-portfolio [hidden] { display: none !important; }
+.trakaksin-portfolio a { color: var(--trakaksin-accent); text-underline-offset: 3px; }
+.trakaksin-portfolio a:hover { text-decoration-thickness: 2px; }
+.trakaksin-portfolio :is(a, button, input, select, [tabindex]):focus-visible { outline: 2px solid var(--trakaksin-accent); outline-offset: 2px; box-shadow: none; }
+.trakaksin-portfolio h1, .trakaksin-portfolio h2, .trakaksin-portfolio h3 { color: inherit; line-height: 1.25; letter-spacing: -.01em; }
+
+/* Text outside cards follows the page colour. */
+.trakaksin-portfolio .trakaksin-meta { color: inherit; opacity: .78; font-size: 13px; margin: 16px 0; }
+.trakaksin-portfolio .trakaksin-footnote { font-size: 12.5px; max-width: 95ch; margin: 0 0 8px; }
+.trakaksin-portfolio .trakaksin-fetched { margin: 0 0 28px; font-size: 13px; }
+
+/* Summary cards. */
+.trakaksin-portfolio .trakaksin-summary { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 0 0 8px; padding: 0; }
+.trakaksin-portfolio .trakaksin-stat { margin: 0; padding: 20px 22px; border: 1px solid var(--trakaksin-line); border-radius: 14px; background: var(--trakaksin-surface); color: var(--trakaksin-ink); box-shadow: var(--trakaksin-shadow); min-width: 0; }
+.trakaksin-portfolio .trakaksin-stat dt { color: var(--trakaksin-muted); font-size: 13px; font-weight: 500; margin: 0; }
+.trakaksin-portfolio .trakaksin-stat dd { margin: 8px 0 0; font-size: 30px; font-weight: 700; line-height: 1.15; letter-spacing: -.01em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.trakaksin-portfolio .trakaksin-stat:last-child dd:not(.trakaksin-stat-note) { font-size: 18px; line-height: 1.3; letter-spacing: 0; }
+.trakaksin-portfolio .trakaksin-stat dd.trakaksin-stat-note { margin-top: 4px; color: var(--trakaksin-muted); font-size: 13px; font-weight: 400; line-height: 1.55; letter-spacing: 0; }
+
+/* Table panel: toolbar, table and footer share one card. */
+.trakaksin-portfolio .trakaksin-scroll { margin: 28px 0 20px; background: var(--trakaksin-surface); color: var(--trakaksin-ink); border: 1px solid var(--trakaksin-line); border-radius: 14px; box-shadow: var(--trakaksin-shadow); overflow-x: auto; }
+.trakaksin-portfolio .trakaksin-scroll:focus-visible { outline-offset: 3px; }
+.trakaksin-portfolio .dt-container { color: var(--trakaksin-muted); font-size: 13px; }
+.trakaksin-portfolio div.dt-container div.dt-layout-row { margin: 0; padding: 0; }
+.trakaksin-portfolio div.dt-container > div.dt-layout-row:first-child:not(.dt-layout-table) { padding: 16px 20px; border-bottom: 1px solid var(--trakaksin-line); }
+.trakaksin-portfolio div.dt-container > div.dt-layout-table + div.dt-layout-row { padding: 14px 20px; border-top: 1px solid var(--trakaksin-line); margin-top: -1px; }
+.trakaksin-portfolio .dt-container .dt-layout-cell { padding: 0; }
+.trakaksin-portfolio .dt-layout-end { gap: 12px; flex-wrap: wrap; }
+.trakaksin-portfolio .dt-container :is(.dt-length, .dt-search) { display: flex; align-items: center; gap: 8px; color: var(--trakaksin-muted); font-size: 13px; }
+.trakaksin-portfolio .dt-container :is(.dt-length, .dt-search) label { margin: 0; }
+.trakaksin-portfolio .dt-container .dt-search input { width: 250px; margin: 0; }
+.trakaksin-portfolio .dt-container .dt-search label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.trakaksin-portfolio .trakaksin-table-title { margin: 0; color: var(--trakaksin-ink); font-size: 17px; font-weight: 700; line-height: 1.2; letter-spacing: -.01em; }
+.trakaksin-portfolio div.dt-container div.dt-layout-row:first-child div.dt-layout-end { gap: 12px; flex-wrap: wrap; }
+.trakaksin-portfolio div.dt-container div.dt-layout-row div.dt-layout-end > * { margin: 0; }
+.trakaksin-portfolio .dt-container .dt-length select { width: auto; min-width: 76px; margin: 0; padding-inline: 12px 30px; background-position: right 8px center; line-height: 36px; }
+.trakaksin-portfolio .dt-container .dt-info { padding: 0; }
+
+.trakaksin-portfolio table.trakaksin-table { width: 100% !important; margin: 0 !important; border-collapse: collapse; border-spacing: 0; background: transparent; color: var(--trakaksin-ink); font-size: 14px; }
+.trakaksin-portfolio .trakaksin-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.trakaksin-portfolio table.trakaksin-table th, .trakaksin-portfolio table.trakaksin-table td,
+.trakaksin-portfolio table.trakaksin-table.dataTable th, .trakaksin-portfolio table.trakaksin-table.dataTable td { padding: 14px 16px; border: 0; border-bottom: 1px solid var(--trakaksin-line); vertical-align: middle; text-align: start; }
+.trakaksin-portfolio table.trakaksin-table thead th, .trakaksin-portfolio table.trakaksin-table.dataTable thead th { background: var(--trakaksin-head); color: var(--trakaksin-muted); font-size: 11.5px; font-weight: 600; letter-spacing: .07em; text-transform: uppercase; white-space: nowrap; }
+.trakaksin-portfolio table.trakaksin-table.dataTable thead th.dt-ordering-asc, .trakaksin-portfolio table.trakaksin-table.dataTable thead th.dt-ordering-desc { color: var(--trakaksin-ink); }
+.trakaksin-portfolio table.trakaksin-table.dataTable thead th.dt-orderable-asc:hover, .trakaksin-portfolio table.trakaksin-table.dataTable thead th.dt-orderable-desc:hover { color: var(--trakaksin-ink); outline: none; }
+/* Sort arrow sits right after the label: ↕ idle, ▲/▼ in the accent colour when active. */
+.trakaksin-portfolio table.dataTable thead > tr > th div.dt-column-header { display: inline-flex; flex-direction: row !important; justify-content: flex-start; align-items: center; gap: 6px; }
+.trakaksin-portfolio table.dataTable thead > tr > th .dt-column-order { position: static !important; width: auto !important; height: auto !important; }
+.trakaksin-portfolio table.dataTable thead > tr > th .dt-column-order::after { display: none !important; }
+.trakaksin-portfolio table.dataTable thead > tr > th:is(.dt-orderable-asc, .dt-orderable-desc) .dt-column-order::before { content: "\2195" !important; position: static !important; display: inline !important; border: 0 !important; opacity: .4 !important; font-size: 10px !important; line-height: 1 !important; letter-spacing: 0; }
+.trakaksin-portfolio table.dataTable thead > tr > th.dt-ordering-asc .dt-column-order::before { content: "\25B2" !important; opacity: 1 !important; color: var(--trakaksin-accent); }
+.trakaksin-portfolio table.dataTable thead > tr > th.dt-ordering-desc .dt-column-order::before { content: "\25BC" !important; opacity: 1 !important; color: var(--trakaksin-accent); }
+.trakaksin-portfolio .trakaksin-table tbody tr:last-child > td { border-bottom: 0; }
+.trakaksin-portfolio .trakaksin-table tbody tr:hover > td { background: var(--trakaksin-hover); }
+.trakaksin-portfolio table.trakaksin-table .trakaksin-sl { width: 1%; white-space: nowrap; }
+.trakaksin-portfolio table.trakaksin-table td.trakaksin-sl { color: var(--trakaksin-muted); font: 500 13px var(--trakaksin-mono); }
+.trakaksin-portfolio table.trakaksin-table .trakaksin-item { min-width: 260px; white-space: normal; overflow-wrap: anywhere; }
+.trakaksin-portfolio table.trakaksin-table .trakaksin-metric { width: 1%; white-space: nowrap; }
+.trakaksin-portfolio table.trakaksin-table td.trakaksin-metric { font: 500 13.5px var(--trakaksin-mono); font-variant-numeric: tabular-nums; }
+.trakaksin-portfolio .trakaksin-item-name { display: block; color: var(--trakaksin-ink); font-size: 14.5px; font-weight: 600; line-height: 1.35; }
+.trakaksin-portfolio a.trakaksin-item-name { color: var(--trakaksin-ink); text-decoration: none; }
+.trakaksin-portfolio a.trakaksin-item-name:hover, .trakaksin-portfolio a.trakaksin-item-name:focus-visible { color: var(--trakaksin-accent); }
+.trakaksin-portfolio a.trakaksin-item-name:hover { text-decoration: underline; }
+.trakaksin-portfolio .trakaksin-item-sub { display: block; margin-top: 3px; color: var(--trakaksin-muted); font-size: 13px; line-height: 1.45; }
+.trakaksin-portfolio .trakaksin-item-type { display: inline-block; margin-top: 9px; padding: 4px 9px; border-radius: 999px; background: var(--trakaksin-accent-soft); color: var(--trakaksin-accent); font-size: 11px; font-weight: 600; line-height: 1; }
+
+/* Responsive details control and child rows. */
+/* Expand control: green round plus, red minus when open. */
+.trakaksin-portfolio table.dataTable.dtr-column > tbody > tr > td.dtr-control::before { content: "+"; display: inline-grid; place-items: center; box-sizing: border-box; width: 18px; height: 18px; margin-inline-end: 8px; border: 2px solid #fff; border-radius: 50%; background: #31b131; box-shadow: 0 0 3px #444; color: #fff; font: 700 14px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; vertical-align: middle; }
+.trakaksin-portfolio table.dataTable.dtr-column > tbody > tr > td.dtr-control:hover::before { background: #2a9a2a; }
+.trakaksin-portfolio table.dataTable.dtr-column > tbody > tr.dtr-expanded > td.dtr-control::before { content: "\2212"; border: 2px solid #fff; background: #d33333; color: #fff; }
+.trakaksin-portfolio table.dataTable.dtr-column:not(.collapsed) > tbody > tr > td.dtr-control { cursor: default; }
+.trakaksin-portfolio table.dataTable.dtr-column:not(.collapsed) > tbody > tr > td.dtr-control::before { display: none; }
+.trakaksin-portfolio table.dataTable > tbody > tr.child > td.child { padding: 18px 20px 20px 60px; background: #fbfcfe; }
+.trakaksin-portfolio table.dataTable > tbody > tr.child ul.dtr-details { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px 28px; width: 100%; margin: 0; padding: 0; }
+.trakaksin-portfolio table.dataTable > tbody > tr.child ul.dtr-details > li { padding: 0; border: 0; }
+.trakaksin-portfolio table.dataTable > tbody > tr.child span.dtr-title { display: block; min-width: 0; color: var(--trakaksin-muted); font-size: 12px; font-weight: 500; }
+.trakaksin-portfolio table.dataTable > tbody > tr.child span.dtr-data { display: block; margin-top: 3px; color: var(--trakaksin-ink); font-weight: 600; font-variant-numeric: tabular-nums; }
+
+/* Badges and rating. */
+.trakaksin-portfolio .trakaksin-badge { display: inline-block; min-width: 40px; padding: 4px 8px; border-radius: 8px; font: 600 13px var(--trakaksin-mono); text-align: center; text-decoration: none; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.trakaksin-portfolio .trakaksin-green { background: var(--trakaksin-green-bg); color: var(--trakaksin-green); }
+.trakaksin-portfolio .trakaksin-amber { background: var(--trakaksin-amber-bg); color: var(--trakaksin-amber); }
+.trakaksin-portfolio .trakaksin-red { background: var(--trakaksin-red-bg); color: var(--trakaksin-red); }
+/* Release gap follows the design: fresh green, mid grey, overdue amber. */
+/* Release gap reads as "N days ago"; the tone only tints the text. */
+.trakaksin-portfolio .trakaksin-gap { white-space: nowrap; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; font-size: 14px; font-weight: 500; }
+.trakaksin-portfolio .trakaksin-gap.trakaksin-green { background: none; color: var(--trakaksin-muted); }
+.trakaksin-portfolio .trakaksin-gap.trakaksin-amber { background: none; color: var(--trakaksin-muted); }
+.trakaksin-portfolio .trakaksin-gap.trakaksin-red { background: none; color: var(--trakaksin-amber); }
+.trakaksin-portfolio .trakaksin-rating { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
+.trakaksin-portfolio .trakaksin-stars { position: relative; display: inline-block; color: var(--trakaksin-star-off); font-family: Arial, sans-serif; font-size: 14px; letter-spacing: 1px; line-height: 1; }
+.trakaksin-portfolio .trakaksin-stars::before { content: "\2605\2605\2605\2605\2605"; }
+.trakaksin-portfolio .trakaksin-stars::after { content: "\2605\2605\2605\2605\2605"; position: absolute; inset: 0 auto 0 0; width: var(--trakaksin-fill, 0%); overflow: hidden; color: var(--trakaksin-star); white-space: nowrap; }
+.trakaksin-portfolio .trakaksin-rating-value { font: 600 13.5px var(--trakaksin-mono); font-variant-numeric: tabular-nums; }
+
+/* Controls. */
+.trakaksin-portfolio button, .trakaksin-portfolio input[type="submit"] { min-height: 38px; padding: 0 14px; border: 1px solid var(--trakaksin-control); border-radius: 9px; background: var(--trakaksin-surface); color: var(--trakaksin-ink); font-family: inherit; font-size: 13px; font-weight: 600; line-height: 1; cursor: pointer; box-shadow: none; }
+.trakaksin-portfolio button:hover { border-color: #aab3c4; background: var(--trakaksin-hover); }
+.trakaksin-portfolio input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]):not([type="submit"]), .trakaksin-portfolio select { min-height: 38px; max-width: 100%; padding: 0 12px; border: 1px solid var(--trakaksin-control); border-radius: 9px; background-color: var(--trakaksin-surface); color: var(--trakaksin-ink); font-family: inherit; font-size: 14px; font-weight: 500; box-shadow: none; }
+.trakaksin-portfolio select { padding-inline-end: 28px; }
+.trakaksin-portfolio input::placeholder { color: #8a93a4; opacity: 1; }
+.trakaksin-portfolio div.dt-container .dt-paging nav { display: flex; flex-wrap: wrap; gap: 6px; }
+.trakaksin-portfolio div.dt-container .dt-paging .dt-paging-button { min-width: 36px; min-height: 36px; margin: 0; padding: 0 10px; border: 1px solid var(--trakaksin-control) !important; border-radius: 9px; background: var(--trakaksin-surface) !important; color: var(--trakaksin-ink) !important; font-weight: 600; box-shadow: none !important; }
+.trakaksin-portfolio div.dt-container .dt-paging .dt-paging-button:hover:not(.disabled):not(.current) { border-color: #aab3c4 !important; background: var(--trakaksin-hover) !important; }
+.trakaksin-portfolio div.dt-container .dt-paging .dt-paging-button.current { border-color: var(--trakaksin-accent) !important; background: var(--trakaksin-accent) !important; color: #fff !important; }
+.trakaksin-portfolio div.dt-container .dt-paging .dt-paging-button.disabled { opacity: .4; cursor: default; }
+
+/* Type filter: a segmented control. */
+.trakaksin-portfolio .trakaksin-type-filter { display: inline-flex; margin: 0 0 4px; padding: 3px; gap: 2px; border: 1px solid var(--trakaksin-line); border-radius: 11px; background: var(--trakaksin-surface); box-shadow: var(--trakaksin-shadow); }
+.trakaksin-portfolio .trakaksin-type-filter button { min-height: 34px; border: 0; border-radius: 8px; background: transparent; color: var(--trakaksin-muted); }
+.trakaksin-portfolio .trakaksin-type-filter button:hover { background: var(--trakaksin-hover); color: var(--trakaksin-ink); }
+.trakaksin-portfolio .trakaksin-type-filter button[aria-pressed="true"] { background: var(--trakaksin-accent); color: #fff; }
+.trakaksin-portfolio .trakaksin-actions { display: flex; gap: 8px; justify-content: flex-end; }
+
+/* Admin: Needs attention, notices, review card, heading and settings. */
+.trakaksin-portfolio .trakaksin-attention, .trakaksin-portfolio .trakaksin-review-card { margin: 16px 0; padding: 20px 22px; border: 1px solid var(--trakaksin-line); border-radius: 14px; background: var(--trakaksin-surface); color: var(--trakaksin-ink); box-shadow: var(--trakaksin-shadow); }
+.trakaksin-portfolio .trakaksin-attention h2 { margin: 0 0 12px; color: var(--trakaksin-ink); font-size: 17px; font-weight: 700; }
+.trakaksin-portfolio .trakaksin-attention ul { list-style: none; margin: 0; padding: 0; }
+.trakaksin-portfolio .trakaksin-attention li { padding: 10px 0; border-top: 1px solid var(--trakaksin-line); }
+.trakaksin-portfolio .trakaksin-reasons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.trakaksin-portfolio .trakaksin-reasons .trakaksin-badge { min-width: 0; font-family: inherit; font-size: 12px; font-weight: 600; white-space: normal; }
+.trakaksin-portfolio .trakaksin-attention-toggle { margin-top: 12px; }
+.trakaksin-portfolio .trakaksin-notice { margin: 16px 0; padding: 12px 16px; border-radius: 10px; background: var(--trakaksin-amber-bg); color: var(--trakaksin-amber); }
+.trakaksin-portfolio.trakaksin-admin { margin-top: 20px; padding: 0; background: transparent; border-radius: 0; }
+.trakaksin-portfolio .trakaksin-admin-heading { display: flex; align-items: flex-end; justify-content: space-between; gap: 20px; margin: 0 0 16px; padding-top: 12px; }
+.trakaksin-portfolio .trakaksin-admin-heading h1 { color: var(--trakaksin-ink); margin: 12px 0 10px; padding: 0; font-size: 42px; font-weight: 800; line-height: 1.1; letter-spacing: -.025em; text-wrap: balance; }
+.trakaksin-portfolio .trakaksin-admin-heading p { margin: 0; color: var(--trakaksin-muted); font-size: 16px; }
+.trakaksin-portfolio .trakaksin-admin-heading .trakaksin-eyebrow { margin: 0; color: var(--trakaksin-accent); font-size: 12px; font-weight: 600; line-height: 1; letter-spacing: .09em; text-transform: uppercase; }
+.trakaksin-portfolio .form-table { border-radius: 14px; background: var(--trakaksin-surface); color: var(--trakaksin-ink); box-shadow: var(--trakaksin-shadow); }
+.trakaksin-portfolio .form-table th, .trakaksin-portfolio .form-table .description { color: var(--trakaksin-ink); }
+.trakaksin-portfolio .form-table th { padding-inline-start: 20px; }
+
+@media (max-width: 860px) {
+	.trakaksin-portfolio .trakaksin-summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.trakaksin-portfolio .trakaksin-admin-heading h1 { font-size: 34px; }
+}
+@media (max-width: 767px) {
+	.trakaksin-portfolio div.dt-container div.dt-layout-row:not(.dt-layout-table) { display: flex; flex-direction: column; align-items: stretch; gap: 12px; }
+	.trakaksin-portfolio div.dt-container div.dt-layout-row:not(.dt-layout-table) div.dt-layout-cell { display: flex; flex-wrap: wrap; justify-content: flex-start; gap: 12px; margin: 0; text-align: start; }
+	.trakaksin-portfolio div.dt-container div.dt-layout-row:not(.dt-layout-table) div.dt-layout-cell > * { margin: 0; }
+}
+@media (max-width: 540px) {
+	.trakaksin-portfolio .trakaksin-summary { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+	.trakaksin-portfolio .trakaksin-stat { padding: 16px 18px; }
+	.trakaksin-portfolio .trakaksin-stat dd { font-size: 24px; }
+	.trakaksin-portfolio div.dt-container > div.dt-layout-row:first-child:not(.dt-layout-table),
+	.trakaksin-portfolio div.dt-container > div.dt-layout-table + div.dt-layout-row { padding: 14px 16px; }
+	.trakaksin-portfolio .dt-container .dt-search { flex-wrap: wrap; width: 100%; }
+	.trakaksin-portfolio .dt-container .dt-search input { width: 100%; }
+	.trakaksin-portfolio table.trakaksin-table th, .trakaksin-portfolio table.trakaksin-table td,
+	.trakaksin-portfolio table.trakaksin-table.dataTable th, .trakaksin-portfolio table.trakaksin-table.dataTable td { padding: 12px; }
+	.trakaksin-portfolio table.trakaksin-table .trakaksin-item { min-width: 170px; overflow-wrap: break-word; }
+	.trakaksin-portfolio table.dataTable > tbody > tr.child > td.child { padding: 14px 16px; }
+	.trakaksin-portfolio .trakaksin-admin-heading { flex-direction: column; align-items: flex-start; }
+	.trakaksin-portfolio .trakaksin-admin-heading h1 { font-size: 30px; }
+	.trakaksin-portfolio .trakaksin-type-filter { display: flex; width: 100%; }
+	.trakaksin-portfolio .trakaksin-type-filter button { flex: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+	.trakaksin-portfolio * { transition: none !important; animation: none !important; }
+}

@@ -1,0 +1,22 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "trakaksin/portfolio",
+  "version": "0.1.2",
+  "title": "Developer Portfolio",
+  "category": "widgets",
+  "icon": "plugins-checked",
+  "description": "Display a WordPress.org author’s plugins and themes.",
+  "textdomain": "trakaksin-release-tracker",
+  "attributes": {
+    "author": { "type": "string" },
+    "type": { "type": "string", "enum": ["plugins", "themes", "all"] },
+    "sort": { "type": "string" },
+    "order": { "type": "string" }
+  },
+  "supports": { "html": false, "align": [ "wide", "full" ] },
+  "editorScript": "trakaksin-editor",
+  "editorStyle": "trakaksin-editor",
+  "style": "trakaksin-portfolio",
+  "viewScript": "trakaksin-portfolio"
+}

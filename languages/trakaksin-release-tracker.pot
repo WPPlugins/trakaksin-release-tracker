@@ -1,0 +1,619 @@
+# Copyright (C) 2026 InfinityTechCare Team
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Trakaksin - Release Tracker 0.1.2\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/trakaksin-release-tracker\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-23T15:55:10+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: trakaksin-release-tracker\n"
+
+#. Plugin Name of the plugin
+#: trakaksin-release-tracker.php
+msgid "Trakaksin - Release Tracker"
+msgstr ""
+
+#. Description of the plugin
+#: trakaksin-release-tracker.php
+msgid "Plugin and theme tracker for developers. Display a WordPress.org author's plugins and themes with accurate update dates, ratings and support statistics."
+msgstr ""
+
+#. Author of the plugin
+#: trakaksin-release-tracker.php
+msgid "InfinityTechCare Team"
+msgstr ""
+
+#. Author URI of the plugin
+#: trakaksin-release-tracker.php
+msgid "https://profiles.wordpress.org/infinitytechcare/"
+msgstr ""
+
+#: src/Admin.php:37
+msgid "Trakaksin"
+msgstr ""
+
+#: src/Admin.php:38
+#: src/Admin.php:184
+msgid "Portfolio Overview"
+msgstr ""
+
+#: src/Admin.php:38
+msgid "Overview"
+msgstr ""
+
+#: src/Admin.php:39
+msgid "Settings"
+msgstr ""
+
+#: src/Admin.php:57
+msgid "Portfolio defaults"
+msgstr ""
+
+#: src/Admin.php:59
+msgid "WordPress.org author username"
+msgstr ""
+
+#: src/Admin.php:60
+msgid "Default portfolio type"
+msgstr ""
+
+#: src/Admin.php:61
+msgid "Green release gap: fewer than this many days"
+msgstr ""
+
+#: src/Admin.php:62
+msgid "Red release gap: this many days or more"
+msgstr ""
+
+#: src/Admin.php:63
+msgid "Enable WordPress.org API requests"
+msgstr ""
+
+#: src/Admin.php:64
+msgid "Cache duration (hours, 1–168)"
+msgstr ""
+
+#: src/Admin.php:65
+msgid "PHP date format"
+msgstr ""
+
+#: src/Admin.php:66
+msgid "Visible columns"
+msgstr ""
+
+#: src/Admin.php:67
+msgid "Default sort column"
+msgstr ""
+
+#: src/Admin.php:68
+msgid "Sort order"
+msgstr ""
+
+#: src/Admin.php:69
+msgid "Enable search"
+msgstr ""
+
+#: src/Admin.php:70
+msgid "Link item names to WordPress.org"
+msgstr ""
+
+#: src/Admin.php:71
+msgid "Rows per page (5–100)"
+msgstr ""
+
+#: src/Admin.php:72
+msgid "Delete settings on uninstall"
+msgstr ""
+
+#: src/Admin.php:106
+#: assets/editor.js:52
+msgid "Ascending"
+msgstr ""
+
+#: src/Admin.php:107
+#: assets/editor.js:53
+msgid "Descending"
+msgstr ""
+
+#: src/Admin.php:111
+#: src/Renderer.php:116
+#: src/Renderer.php:136
+#: assets/editor.js:25
+msgid "Plugins"
+msgstr ""
+
+#: src/Admin.php:112
+#: src/Renderer.php:117
+#: src/Renderer.php:136
+#: assets/editor.js:26
+msgid "Themes"
+msgstr ""
+
+#: src/Admin.php:113
+#: assets/editor.js:27
+msgid "Plugins and themes"
+msgstr ""
+
+#: src/Admin.php:127
+msgid "Allows server requests to api.wordpress.org when a portfolio is displayed. Sends the requested author and your server IP; no visitor tracking. Disable to stop requests. See readme.txt for service terms and privacy links."
+msgstr ""
+
+#: src/Admin.php:150
+msgid "You cannot manage this portfolio."
+msgstr ""
+
+#: src/Admin.php:185
+msgid "Your WordPress.org plugins and themes, in one place."
+msgstr ""
+
+#: src/Admin.php:189
+msgid "Refresh data"
+msgstr ""
+
+#: src/Admin.php:193
+msgid "Choose your author in Settings to get started."
+msgstr ""
+
+#: src/Admin.php:218
+msgid "Portfolio settings"
+msgstr ""
+
+#: src/Admin.php:225
+msgid "Cache maintenance"
+msgstr ""
+
+#: src/Admin.php:229
+msgid "Author to clear"
+msgstr ""
+
+#: src/Admin.php:231
+msgid "Clear cache"
+msgstr ""
+
+#: src/Admin.php:233
+msgid "Display your portfolio"
+msgstr ""
+
+#: src/Admin.php:234
+msgid "Insert the Developer Portfolio block or use this shortcode. Each table displays one author; attributes can override the display defaults."
+msgstr ""
+
+#: src/Renderer.php:39
+msgid "Set a WordPress.org author in Trakaksin settings or add author=\"username\" to [trakaksin]."
+msgstr ""
+
+#. translators: %s: date and time of oldest successful retrieval in the snapshot.
+#: src/Renderer.php:100
+#, php-format
+msgid "Last fetched: %s"
+msgstr ""
+
+#: src/Renderer.php:103
+msgid "The directory could not be reached. Showing previously cached data."
+msgstr ""
+
+#: src/Renderer.php:109
+msgid "No items found for this author."
+msgstr ""
+
+#: src/Renderer.php:112
+#: assets/editor.js:21
+msgid "Portfolio type"
+msgstr ""
+
+#: src/Renderer.php:115
+msgid "All"
+msgstr ""
+
+#: src/Renderer.php:136
+msgid "All items"
+msgstr ""
+
+#: src/Renderer.php:137
+msgid "Developer portfolio table"
+msgstr ""
+
+#: src/Renderer.php:139
+msgid "Developer portfolio"
+msgstr ""
+
+#: src/Renderer.php:141
+msgid "SL"
+msgstr ""
+
+#: src/Renderer.php:160
+msgid "Last updated is directory metadata, not a verified version release date. Installs are approximate. Support counts cover the directory’s reporting window. Summary totals use available values; average rating is the unweighted mean of rated items. Plugin-only fields unavailable for themes appear as —."
+msgstr ""
+
+#: src/Renderer.php:184
+msgid "Published themes"
+msgstr ""
+
+#: src/Renderer.php:184
+msgid "Published plugins"
+msgstr ""
+
+#: src/Renderer.php:184
+msgid "Published plugins and themes"
+msgstr ""
+
+#: src/Renderer.php:186
+msgid "Total item"
+msgid_plural "Total items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Renderer.php:187
+msgid "Active install"
+msgid_plural "Active installs"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Renderer.php:187
+msgid "Approximate, from the directory"
+msgstr ""
+
+#: src/Renderer.php:188
+msgid "Total download"
+msgid_plural "Total downloads"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Renderer.php:188
+msgid "All items combined"
+msgstr ""
+
+#: src/Renderer.php:189
+msgid "Open support thread"
+msgid_plural "Open support threads"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Renderer.php:189
+msgid "Within the reporting window"
+msgstr ""
+
+#: src/Renderer.php:197
+msgid "Average rating"
+msgstr ""
+
+#: src/Renderer.php:197
+msgid "Unweighted mean of rated items"
+msgstr ""
+
+#. translators: %s: days since the item was last updated.
+#: src/Renderer.php:205
+msgid "Longest since update"
+msgstr ""
+
+#. translators: %s: days since the item was last updated.
+#. translators: %s: number of days.
+#: src/Renderer.php:205
+#: src/Renderer.php:312
+#, php-format
+msgid "%s day"
+msgid_plural "%s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: unresolved thread count.
+#: src/Renderer.php:229
+#, php-format
+msgid "%s open support thread"
+msgid_plural "%s open support threads"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: unresolved thread count.
+#: src/Renderer.php:229
+#, php-format
+msgid "Open support: %s"
+msgid_plural "Open support: %s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: elapsed days.
+#: src/Renderer.php:232
+#, php-format
+msgid "Not updated in %s day"
+msgid_plural "Not updated in %s days"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: tested WordPress version, 2: current WordPress version.
+#: src/Renderer.php:235
+#, php-format
+msgid "Tested up to %1$s < WP %2$s"
+msgstr ""
+
+#: src/Renderer.php:253
+msgid "Needs attention"
+msgstr ""
+
+#: src/Renderer.php:255
+msgid "Nothing needs attention in the available data."
+msgstr ""
+
+#: src/Renderer.php:261
+#: assets/portfolio.js:110
+msgid "Show all"
+msgstr ""
+
+#: src/Renderer.php:296
+msgid "Today"
+msgstr ""
+
+#. translators: %s: number of years.
+#: src/Renderer.php:304
+#, php-format
+msgid "%s year"
+msgid_plural "%s years"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of months.
+#: src/Renderer.php:308
+#, php-format
+msgid "%s month"
+msgid_plural "%s months"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: a duration such as "4 months 10 days".
+#: src/Renderer.php:315
+#, php-format
+msgid "%s ago"
+msgstr ""
+
+#: src/Renderer.php:339
+msgid "Theme"
+msgstr ""
+
+#: src/Renderer.php:339
+msgid "Plugin"
+msgstr ""
+
+#: src/Renderer.php:350
+msgid "Older than current WordPress"
+msgstr ""
+
+#: src/Renderer.php:380
+#: src/Renderer.php:384
+msgid "Unknown"
+msgstr ""
+
+#: src/Renderer.php:401
+msgid "Choose a target of at least 1 and less than 5."
+msgstr ""
+
+#: src/Renderer.php:432
+msgid "Enter a valid WordPress.org plugin reviews URL."
+msgstr ""
+
+#: src/Renderer.php:451
+msgid "Review target calculator"
+msgstr ""
+
+#. translators: 1: plugin name, 2: review count, 3: target average.
+#: src/Renderer.php:451
+#, php-format
+msgid "%1$s: an estimated %2$s additional five-star review to reach %3$s. This is a mathematical estimate, not a guarantee."
+msgid_plural "%1$s: an estimated %2$s additional five-star reviews to reach %3$s. This is a mathematical estimate, not a guarantee."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Renderer.php:454
+msgid "Rating distribution is unavailable for this plugin and author."
+msgstr ""
+
+#: src/Repository.php:38
+msgid "Choose an author and enable WordPress.org requests in the plugin settings."
+msgstr ""
+
+#: src/Repository.php:129
+msgid "Directory data is temporarily unavailable. Please try again in five minutes."
+msgstr ""
+
+#: src/Settings.php:54
+msgid "Item"
+msgstr ""
+
+#: src/Settings.php:55
+msgid "Version"
+msgstr ""
+
+#: src/Settings.php:56
+msgid "Added to directory"
+msgstr ""
+
+#: src/Settings.php:57
+#: assets/editor.js:38
+msgid "Last updated"
+msgstr ""
+
+#: src/Settings.php:58
+msgid "Release gap (days)"
+msgstr ""
+
+#: src/Settings.php:59
+msgid "Rating (out of 5)"
+msgstr ""
+
+#: src/Settings.php:60
+msgid "Reviews"
+msgstr ""
+
+#: src/Settings.php:61
+msgid "Downloads"
+msgstr ""
+
+#: src/Settings.php:62
+msgid "Active installs (approx.)"
+msgstr ""
+
+#: src/Settings.php:63
+msgid "Requires WordPress"
+msgstr ""
+
+#: src/Settings.php:64
+msgid "Tested up to"
+msgstr ""
+
+#: src/Settings.php:65
+msgid "Requires PHP"
+msgstr ""
+
+#: src/Settings.php:66
+msgid "Open support"
+msgstr ""
+
+#: assets/editor.js:7
+msgid "Display a WordPress.org author’s plugins and themes."
+msgstr ""
+
+#: assets/editor.js:10
+msgid "Developer Portfolio"
+msgstr ""
+
+#: assets/editor.js:13
+msgid "WordPress.org author"
+msgstr ""
+
+#: assets/editor.js:14
+msgid "Leave blank to use the author from Settings."
+msgstr ""
+
+#: assets/editor.js:24
+#: assets/editor.js:37
+#: assets/editor.js:51
+msgid "Use settings"
+msgstr ""
+
+#: assets/editor.js:34
+msgid "Sort by"
+msgstr ""
+
+#: assets/editor.js:39
+msgid "Name"
+msgstr ""
+
+#: assets/editor.js:40
+msgid "Rating"
+msgstr ""
+
+#: assets/editor.js:41
+msgid "Active installs"
+msgstr ""
+
+#: assets/editor.js:48
+msgid "Order"
+msgstr ""
+
+#: assets/editor.js:60
+msgid "The live portfolio appears on the published page. Configure API access and display defaults under Trakaksin → Settings."
+msgstr ""
+
+#: assets/portfolio.js:45
+#: assets/portfolio.js:58
+msgid "No items to show"
+msgstr ""
+
+#. translators: 1: first row, 2: last row, 3: matching item count.
+#: assets/portfolio.js:47
+#, js-format
+msgid "Showing %1$s–%2$s of %3$s item"
+msgid_plural "Showing %1$s–%2$s of %3$s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: total item count before filtering.
+#: assets/portfolio.js:50
+#, js-format
+msgid "(filtered from %s item)"
+msgid_plural "(filtered from %s items)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/portfolio.js:55
+msgid "Search:"
+msgstr ""
+
+#: assets/portfolio.js:56
+msgid "Find an item…"
+msgstr ""
+
+#: assets/portfolio.js:57
+msgid "Rows per page: _MENU_"
+msgstr ""
+
+#: assets/portfolio.js:59
+msgid "No matching items"
+msgstr ""
+
+#: assets/portfolio.js:60
+msgid "No items available"
+msgstr ""
+
+#: assets/portfolio.js:61
+msgid "‹ Prev"
+msgstr ""
+
+#: assets/portfolio.js:61
+msgid "Next ›"
+msgstr ""
+
+#: assets/portfolio.js:63
+msgid "Activate to sort"
+msgstr ""
+
+#: assets/portfolio.js:64
+msgid "Activate to reverse sorting"
+msgstr ""
+
+#: assets/portfolio.js:65
+msgid "Activate to remove sorting"
+msgstr ""
+
+#: assets/portfolio.js:67
+msgid "First page"
+msgstr ""
+
+#: assets/portfolio.js:68
+msgid "Previous page"
+msgstr ""
+
+#: assets/portfolio.js:69
+msgid "Next page"
+msgstr ""
+
+#: assets/portfolio.js:70
+msgid "Last page"
+msgstr ""
+
+#: assets/portfolio.js:71
+msgid "Page "
+msgstr ""
+
+#: assets/portfolio.js:80
+msgid "Show or hide item details"
+msgstr ""
+
+#: assets/portfolio.js:110
+msgid "Show less"
+msgstr ""
+
+#: assets/block.json
+msgctxt "block title"
+msgid "Developer Portfolio"
+msgstr ""
+
+#: assets/block.json
+msgctxt "block description"
+msgid "Display a WordPress.org author’s plugins and themes."
+msgstr ""
